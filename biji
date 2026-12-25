@@ -1,0 +1,57 @@
+1-1
+A数据标注
+B全样检验
+C判定标注数据是否合格
+不合格，返工
+2-1
+<1>cv2.cvtColor(img, cv2.COLOR_BGR2RGB)
+<2>cv2.flip(img, 1)
+<3>plt.imshow(img_flip)
+
+2-2
+<1>cv2.cvtColor(img, cv2.COLOR_BGR2RGB)
+<2>img.shape
+<3>cv2.getRotationMatrix2D((cols / 2, rows / 2), 15, 1)
+
+题3
+<1>df.duplicated()
+<2>df.drop_duplicates()
+<3>df.drop_duplicates()
+<4>df_clean.to_csv('comment_cleaned.csv', index=False)
+print('清洗后的数据已导出为 comment_cleaned.csv')
+
+题4
+<1>random.shuffle(fs) 
+<2>0.6
+<3> os.mkdir(trainPath)
+<4>os.mkdir(testPath)
+<5>shutil.copy(path+f, trainPath+f)
+<6>shutil.copy(path+f, testPath+f)
+
+题5
+5-1
+ssh nle@192.168.60.39
+yes
+12345678
+pwd
+
+5-2
+改IP，改网关，网服务器，点击应用配置
+ssh nle@192.168.20.12
+yes
+12345678
+nmcli device show eth0
+
+题6
+A当前接待模式是否为"人工优先"
+B当前是否有空闲人工坐席
+C机器人能否完成本次接待
+
+题7
+本专题围绕数据标注岗位的核心技能，按“数据定义 → 数据归纳方法 → 数据标注工具介绍 → 标注数据审核”的顺序展开。
+
+需要安装opencv-python
+1、打开anaconda prompt 右键使用管理员运行
+2、切换目录到 cd C:\Users\NNXY\Desktop\
+3、安装库：pip install op 使用tab键自动补全
+4、完成后输入 jupyter lab 重新启
